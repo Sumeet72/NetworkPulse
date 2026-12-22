@@ -1,0 +1,20 @@
+[server]
+# Only this computer can open the dashboard. Without this line Streamlit
+# listens on every interface, so others on your Wi-Fi could see your data.
+address = "localhost"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"
+
+[theme]
+base = "dark"
+primaryColor = "#338ced"
+backgroundColor = "#0e1217"
+secondaryBackgroundColor = "#151a21"
+textColor = "#e8ebef"
+borderColor = "#28303a"
+baseRadius = "8px"
+headingFontSizes = ["2rem", "1.5rem", "1.15rem"]
